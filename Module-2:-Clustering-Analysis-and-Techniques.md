@@ -163,7 +163,7 @@ The weaknesses of density-based clustering methods include the following:
 - Choosing the Number of Clusters in Hierarchical Clustering
 ## Hierarchical Clustering & Dendrogram
 
-[![image](https://user-images.githubusercontent.com/65155038/156925784-ef4e97b9-d1ec-4438-b3b3-9110b2de136e.png)](https://www.youtube.com/watch?v=ijUMKMC4f9I&t)
+[![image](https://user-images.githubusercontent.com/65155038/156925784-ef4e97b9-d1ec-4438-b3b3-9110b2de136e.png)](https://youtu.be/ijUMKMC4f9I)
 
 Hierarchical Clustering
 Hierarchical clustering involves creating clusters that have a predetermined ordering from top to bottom. For example, all files and folders on the hard disk are organized in a hierarchy. There are two types of hierarchical clustering, Divisive and Agglomerative.
