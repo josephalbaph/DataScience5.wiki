@@ -165,35 +165,75 @@ The weaknesses of density-based clustering methods include the following:
 
 [![image](https://user-images.githubusercontent.com/65155038/156925784-ef4e97b9-d1ec-4438-b3b3-9110b2de136e.png)](https://youtu.be/ijUMKMC4f9I)
 
-Hierarchical Clustering
+## Hierarchical Clustering
+
 Hierarchical clustering involves creating clusters that have a predetermined ordering from top to bottom. For example, all files and folders on the hard disk are organized in a hierarchy. There are two types of hierarchical clustering, Divisive and Agglomerative.
-Divisive method
+
+![image](https://user-images.githubusercontent.com/65155038/156927267-9d899c37-e0f8-49c3-b421-64e2fc148921.png)
+
+## Divisive method
+
 Divisive hierarchical clustering or top-down clustering method works by starting with 1 cluster containing the entire data set and then partitioning the cluster to two least similar clusters.
+
 We proceed recursively on each cluster until there is one cluster for each observation.
+
 There is evidence that divisive algorithms produce more accurate hierarchies than agglomerative algorithms in some circumstances but is conceptually more complex.
-Agglomerative method
+
+## Agglomerative method
+
 Agglomerative clustering or bottom-up clustering method starts with each observation as its own cluster.
+
 Then, compute the similarity (e.g., distance) between each of the clusters and join the two most similar clusters.
+
 Finally, repeat steps 2 and 3 until there is only a single cluster left.
-Linkages in Clustering
+
+## Linkages in Clustering
+
 Before any clustering is performed, it is required to determine the proximity matrix containing the distance between each point using a distance function. Then, the matrix is updated to display the distance between each cluster.
-In simple words, we need to define what “close” means.
+
+__In simple words, we need to define what “close” means.__
+
 The distance itself or the measurement unit can be Euclidean or Manhattan distance.
+
 There are a variety of possible metrics to set how the distance between each cluster is measured, but we will list the 4 most popular here: single-linkage, complete-linkage, average-linkage, and centroid-linkage.
-Single-Linkage
+
+## Single-Linkage
+
 Single-linkage (nearest neighbour) is the shortest distance between a pair of observations in two clusters. For example, the distance between clusters “r” and “s” to the left is equal to the length of the arrow between their two closest points.
+
+![image](https://user-images.githubusercontent.com/65155038/156927827-ae74eb43-78e4-47ba-846e-1d12eaad8d65.png)
+
 It can sometimes produce clusters where observations in different clusters are closer together than to observations within their own clusters. These clusters can appear spread-out.
-Complete Linkage
+
+## Complete Linkage
+
 Complete-linkage (farthest neighbour) is where distance is measured between the farthest pair of observations in two clusters. For example, the distance between clusters “r” and “s” to the left is equal to the length of the arrow between their two furthest points.
+
+![image](https://user-images.githubusercontent.com/65155038/156927858-6c12413d-cb09-4bed-b8a1-a3e51cf6b4b5.png)
+
 This method usually produces tighter clusters than single-linkage, but these tight clusters can end up very close together. Along with average-linkage, it is one of the more popular distance metrics.
-Average Linkage
+
+## Average Linkage
+
 Average-linkage is where the distance between each pair of observations in each cluster are added up and divided by the number of pairs to get an average inter-cluster distance. For example, the distance between clusters “r” and “s” to the left is equal to the average length each arrow between connecting the points of one cluster to the other.
+
+![image](https://user-images.githubusercontent.com/65155038/156927895-2d108709-e5e6-4fb9-a00b-707bb647ec22.png)
+
 Average-linkage and complete-linkage are the two most popular distance metrics in hierarchical clustering.
-Centroid-Linkage
+
+## Centroid-Linkage
+
 Centroid-linkage is the distance between the centroids of two clusters.
+
 As the centroids move with new observations, it is possible that the smaller clusters are more similar to the new larger cluster than to their individual clusters causing an inversion in the dendrogram. This problem doesn’t arise in the other linkage methods because the clusters being merged will always be more similar to themselves than to the new larger cluster.
-Hierarchical Clustering
-Steps to perform Hierarchical Clustering (Agglomerative)
+
+![image](https://user-images.githubusercontent.com/65155038/156927944-e2ad10bd-a57c-40b4-8768-6858f243a467.png)
+
+## Hierarchical Clustering
+
+[![Hierarchical Clustering](https://user-images.githubusercontent.com/65155038/156928123-3cb6a170-7e90-47b9-be92-7f83ee871474.png)](https://youtu.be/7xHsRkOdVwo)
+
+## Steps to perform Hierarchical Clustering (Agglomerative)
 At the start, treat each data point as one cluster. Therefore, the number of clusters at the start will be K, while K is an integer representing the number of data points.
 Form a cluster by joining the two closest data points resulting in K-1 clusters.
 Form more clusters by joining the two closest clusters resulting in K-2 clusters.
